@@ -1,0 +1,20 @@
+{
+  "name": "app-monorepo",
+  "version": "1.0.0",
+  "description": "Locket-style real-time photo & video sharing app",
+  "private": true,
+  "scripts": {
+    "backend:dev": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "backend:migrate": "cd backend && npm run db:migrate",
+    "backend:seed": "cd backend && npm run db:seed",
+    "frontend:start": "cd frontend && npm start",
+    "frontend:android": "cd frontend && npm run android",
+    "frontend:ios": "cd frontend && npm run ios",
+    "frontend:lint": "cd frontend && npm run lint",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "typescript": "^6.0.3"
+  }
+}
